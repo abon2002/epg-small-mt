@@ -30,8 +30,8 @@ URLS = [
     'https://iptv-epg.org/files/epg-us.xml.gz',
     'https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz',
     'https://epgshare01.online/epgshare01/epg_ripper_MT1.xml.gz',
-    'https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz',
-    ]
+    'https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz', 
+]
 
 def get_tvg_ids_from_remote_m3u():
     """Downloads M3U from GitFlic and extracts tvg-id values."""
