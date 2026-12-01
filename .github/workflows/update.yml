@@ -48,24 +48,4 @@ jobs:
           
           # Force push to overwrite the old file with the new one
           git push --force
-
-          - name: Check out public feed repository
-        uses: actions/checkout@v7
-        with:
-          repository: abon2002/epg-small-url-REPO
-          token: ${{ secrets.PUBLIC_REPO_TOKEN }}
-          path: public-feed
-
-      - name: Publish refreshed feed
-        run: |
-          cp epgs/light-epg.xml.gz public-feed/light-epg.xml.gz
-          git -C public-feed config user.name "github-actions[bot]"
-          git -C public-feed config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git -C public-feed add light-epg.xml.gz
-          if git -C public-feed diff --cached --quiet; then
-            echo "Public feed is already up to date."
-          else
-            git -C public-feed commit -m "Update EPG feed"
-            git -C public-feed push
-          fi
-
+       
