@@ -34,6 +34,7 @@ URLS = [
     'https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz',
     'https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz',
     'https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,'
+    'https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,'
 ]
 
 def get_tvg_ids_from_remote_m3u():
