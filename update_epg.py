@@ -24,18 +24,10 @@ os.makedirs(OUTPUT_DIR, exist_ok=True)
 OUTPUT_FILE_GZ = os.path.join(OUTPUT_DIR, f"{NAME}-epg.xml.gz")
 
 URLS = [
-    'https://github.com/matthuisman/i.mjh.nz/raw/master/Plex/all.xml.gz',
-    'https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/all.xml.gz',
-    'https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/all.xml.gz',
-    'https://iptv-epg.org/files/epg-us.xml.gz',
-    'https://epgshare01.online/epgshare01/epg_ripper_MT1.xml.gz',
-    'https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz',
-    'https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz',
-    'https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,'
-    'https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz,'
-    'https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,'  
-    'https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,'
-    'https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz.'
+    'https://randomgamingdev.github.io/LinkCombiner/comp.html#["https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/all.xml.gz","https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/all.xml.gz"]
+',
+    'https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz'.
+    
 ]
 
 def get_tvg_ids_from_remote_m3u():
