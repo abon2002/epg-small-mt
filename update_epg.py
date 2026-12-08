@@ -24,10 +24,9 @@ os.makedirs(OUTPUT_DIR, exist_ok=True)
 OUTPUT_FILE_GZ = os.path.join(OUTPUT_DIR, f"{NAME}-epg.xml.gz")
 
 URLS = [
-    'https://randomgamingdev.github.io/LinkCombiner/comp.html#["https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/all.xml.gz","https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/all.xml.gz"]
-',
-    'https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz'.
-    
+    'https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/all.xml.gz',
+    'https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/all.xml.gz',
+    'https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz'.    
 ]
 
 def get_tvg_ids_from_remote_m3u():
