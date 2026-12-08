@@ -27,7 +27,6 @@ URLS = [
     'https://github.com/matthuisman/i.mjh.nz/raw/master/Plex/all.xml.gz',
     'https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/all.xml.gz',
     'https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/all.xml.gz',
-    'https://iptv-epg.org/files/epg-us.xml.gz',
     'https://epgshare01.online/epgshare01/epg_ripper_MT1.xml.gz',
     'https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz',
     'https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz',
