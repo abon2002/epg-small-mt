@@ -29,13 +29,12 @@ URLS = [
     'https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/all.xml.gz',
     'https://epgshare01.online/epgshare01/epg_ripper_MT1.xml.gz',
     'https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz',
-    'https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz',
     'https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,'
     'https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz,'
     'https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,'  
     'https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,'
-    'https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz.'
-    
+    'https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,'
+    'https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz.'
 ]
 
 def get_tvg_ids_from_remote_m3u():
