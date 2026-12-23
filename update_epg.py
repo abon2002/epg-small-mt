@@ -34,6 +34,7 @@ URLS = [
     'https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,'  
     'https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,'
     'https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,'
+    'https://github.com/matthuisman/i.mjh.nz/raw/master/Roku/all.xml.gz,'
     'https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz.'
 ]
 
